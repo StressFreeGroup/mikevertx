@@ -202,7 +202,7 @@
 
         /* COMPANIES I'VE BUILT - SFG STYLE WITH REAL LOGOS */
         #launched { background: var(--white); }
-        .launched-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+        .launched-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
         .launched-card { background: var(--grey-50); border: 1px solid var(--grey-200); border-radius: 16px; padding: 1.75rem; text-align: center; transition: all 0.3s ease; cursor: pointer; text-decoration: none; display: block; }
         .launched-card:hover { background: white; box-shadow: 0 15px 50px rgba(0,0,0,0.1); transform: translateY(-6px); border-color: var(--grey-300); }
         .launched-logo { height: 90px; margin: 0 auto 1.25rem; display: flex; align-items: center; justify-content: center; }
@@ -510,8 +510,17 @@
                         <div class="career-year-text">2026 <small>Present</small></div>
                     </div>
                     <div class="career-main-card">
-                        <h3>Expanded Stress Free Group's Services</h3>
+                        <div class="career-main-card-header">
+                            <div>
+                                <h3>Expanded Stress Free Group Services</h3>
+                                <div class="career-company"><a href="https://www.stressfreegroup.com" target="_blank">Stress Free Group</a> — San Diego, CA</div>
+                            </div>
+                            <img src="https://www.stressfreegroup.com/assets/sfg-logo.webp" alt="Stress Free Group" class="career-main-logo">
+                        </div>
                         <p class="career-desc">Diversified the Stress Free Group portfolio with strategic new service lines, each leveraging our core competencies in logistics, staffing, fleet management, and technology. Each division operates independently while benefiting from shared infrastructure and operational expertise.</p>
+                        <div class="career-websites">
+                            <a href="https://www.stressfreegroup.com" target="_blank">www.StressFreeGroup.com</a>
+                        </div>
                     </div>
                     <!-- Sub-milestones outside main card with horizontal dashes -->
                     <div class="career-sub-items career-sub-items-standalone">
@@ -542,7 +551,7 @@
                                     <img src="https://www.stressfreegroup.com/assets/rvfms-B5MPrwF5.webp" alt="RVFMS" class="career-sub-logo">
                                 </div>
                                 <p>Proprietary SaaS fleet management platform built to streamline RV rental operations, owner statements, maintenance tracking, and reservation management at scale.</p>
-                                <a href="https://rvfms.stressfreervs.com" target="_blank" class="career-link">rvfms.stressfreervs.com →</a>
+                                <a href="https://www.rvfms.com" target="_blank" class="career-link">www.RVFMS.com →</a>
                             </div>
                         </div>
                         <div class="career-sub-item">
@@ -557,6 +566,23 @@
                                 </div>
                                 <p>Interior damage liability protection product offering peace of mind coverage for RV renters, protecting against accidental interior damage during their trip.</p>
                                 <a href="https://www.stressfreeshield.com" target="_blank" class="career-link">www.stressfreeshield.com →</a>
+                            </div>
+                        </div>
+                        <div class="career-sub-item">
+                            <div class="career-sub-card">
+                                <div class="career-sub-card-header">
+                                    <h4>Stress Free Web</h4>
+                                    <svg width="64" height="64" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="career-sub-logo">
+                                        <defs><linearGradient id="webGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00838F"/><stop offset="100%" stop-color="#006064"/></linearGradient></defs>
+                                        <circle cx="50" cy="50" r="40" fill="url(#webGrad)"/>
+                                        <ellipse cx="50" cy="50" rx="18" ry="38" stroke="white" stroke-width="3" fill="none"/>
+                                        <line x1="12" y1="50" x2="88" y2="50" stroke="white" stroke-width="3"/>
+                                        <path d="M18 32 Q50 28 82 32" stroke="white" stroke-width="2.5" fill="none"/>
+                                        <path d="M18 68 Q50 72 82 68" stroke="white" stroke-width="2.5" fill="none"/>
+                                    </svg>
+                                </div>
+                                <p>Full-service web design, development, and digital services agency providing custom websites, hosting, and ongoing support for small businesses.</p>
+                                <a href="https://www.stressfreeweb.com" target="_blank" class="career-link">www.StressFreeWeb.com →</a>
                             </div>
                         </div>
                     </div>
@@ -801,12 +827,33 @@
                     <h3>Stress Free Staffing</h3>
                     <p>Staffing & events</p>
                 </a>
+                <a href="https://www.stressfreeweb.com" target="_blank" class="launched-card">
+                    <div class="launched-logo">
+                        <svg width="80" height="80" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs><linearGradient id="webGrad3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00838F"/><stop offset="100%" stop-color="#006064"/></linearGradient></defs>
+                            <circle cx="50" cy="50" r="40" fill="url(#webGrad3)"/>
+                            <ellipse cx="50" cy="50" rx="18" ry="38" stroke="white" stroke-width="3" fill="none"/>
+                            <line x1="12" y1="50" x2="88" y2="50" stroke="white" stroke-width="3"/>
+                            <path d="M18 32 Q50 28 82 32" stroke="white" stroke-width="2.5" fill="none"/>
+                            <path d="M18 68 Q50 72 82 68" stroke="white" stroke-width="2.5" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3>Stress Free Web</h3>
+                    <p>Web design & digital services</p>
+                </a>
+                <a href="https://www.fmsbrands.com" target="_blank" class="launched-card">
+                    <div class="launched-logo">
+                        <img src="images/fmsbrands-logo.png" alt="FMS Brands">
+                    </div>
+                    <h3>FMS Brands</h3>
+                    <p>Fleet management solutions</p>
+                </a>
             </div>
 
             <!-- Extended Services Row -->
             <h3 style="font-family: var(--font-display); font-size: 1.25rem; color: var(--grey-700); margin: 2.5rem 0 1.5rem; font-weight: 500;">Extended Services</h3>
             <div class="launched-grid" style="grid-template-columns: repeat(3, 1fr);">
-                <a href="https://rvfms-stressfreervs.vercel.app" target="_blank" class="launched-card">
+                <a href="https://www.rvfms.com" target="_blank" class="launched-card">
                     <div class="launched-logo">
                         <img src="https://www.stressfreegroup.com/assets/rvfms-B5MPrwF5.webp" alt="RVFMS">
                     </div>
