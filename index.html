@@ -321,11 +321,13 @@
 
         /* RESPONSIVE */
         @media (max-width: 1024px) {
+            .container { padding: 0 1.25rem; overflow-x: hidden; }
+            body { overflow-x: hidden; }
             .hero-grid { grid-template-columns: 1fr; text-align: center; }
-            .hero-image { display: none; }
+            .hero-image { display: block; width: 200px; height: 250px; margin: 0 auto 2rem; border-radius: 12px; }
             .hero-stats { grid-template-columns: repeat(2, 1fr); }
             .hero-contact { justify-content: center; }
-            .hero-buttons { justify-content: center; }
+            .hero-buttons { justify-content: center; flex-wrap: wrap; }
             .looking-grid { grid-template-columns: 1fr; }
             .why-grid { grid-template-columns: 1fr; }
             .launched-grid { grid-template-columns: repeat(2, 1fr); }
@@ -333,22 +335,27 @@
             .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
         }
         @media (max-width: 768px) {
-            section { padding: 3.5rem 0; }
-            .hero-content h1 { font-size: 2.5rem; }
-            .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-            .career-grid { padding-left: 50px; }
-            .career-grid::before { left: 12px; }
+            section { padding: 3rem 0; }
+            .container { padding: 0 1rem; }
+            .hero-content h1 { font-size: 2rem; }
+            .hero-image { width: 180px; height: 225px; }
+            .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .career-grid { padding-left: 40px; }
+            .career-grid::before { left: 8px; }
             .career-year-header { flex-wrap: wrap; }
-            .career-year-header::before { left: -30px; width: 30px; }
-            .career-year-dot { left: -38px; }
+            .career-year-header::before { left: -25px; width: 25px; }
+            .career-year-dot { left: -32px; width: 16px; height: 16px; }
             .career-year-label { width: 100%; margin-left: 0; margin-top: 0.25rem; font-size: 0.875rem; }
-            .career-sub-items { padding-left: 1.5rem; }
-            .career-main-card { margin-left: 0; }
-            .career-sub-logo, .career-main-logo { width: 40px; height: 40px; }
-            .launched-grid { grid-template-columns: repeat(2, 1fr) !important; }
+            .career-sub-items { padding-left: 1rem; }
+            .career-main-card { margin-left: 0; padding: 1.25rem; }
+            .career-sub-logo, .career-main-logo { width: 56px; height: 56px; }
+            .career-sub-card { padding: 1.25rem; }
+            .launched-grid { grid-template-columns: 1fr !important; }
             .clients-grid { grid-template-columns: repeat(3, 1fr); }
             .portfolio-grid, .testimonials-grid { grid-template-columns: 1fr; }
             .nav-links { display: none; }
+            .section-title { font-size: 2rem; }
+            .looking-card, .why-card { padding: 1.5rem; }
         }
     </style>
 
@@ -567,7 +574,7 @@
                         <a href="files/RESUME_MICHAEL_KATZ_2026.pdf" class="btn btn-outline" download>Download Resume</a>
                     </div>
                 </div>
-                <img src="images/mike-katz.jpg" alt="Mike Katz, experiential marketing executive" width="300" height="380" class="hero-image">
+                <img src="images/mike-katz.png" alt="Mike Katz, experiential marketing executive" width="300" height="380" class="hero-image">
             </div>
         </div>
     </section>
@@ -849,20 +856,20 @@
                 <!-- 2016-2019 Look Media -->
                 <div class="career-year-block">
                     <div class="career-year-header">
-                        <a href="https://lookmg.com" target="_blank" class="career-year-dot clickable" title="Look Media"></a>
+                        <a href="https://lookmediausa.com" target="_blank" class="career-year-dot clickable" title="Look Media"></a>
                         <div class="career-year-text">2016 <small>2019</small></div>
                     </div>
                     <div class="career-main-card">
                         <div class="career-main-card-header">
                             <div>
                                 <h3>Sr. National Director of Sales</h3>
-                                <div class="career-company"><a href="https://lookmg.com" target="_blank">Look Media</a> / The Sampling Agency — San Diego, CA</div>
+                                <div class="career-company"><a href="https://lookmediausa.com" target="_blank">Look Media</a> / The Sampling Agency — San Diego, CA</div>
                             </div>
                             <img src="images/lookmedia-logo.png" alt="Look Media" class="career-main-logo">
                         </div>
                         <div class="career-desc">Spearheaded creation of The Sampling Agency division from the ground up. Developed and launched proprietary Talent Portal software to manage thousands of field contractors across the country. Grew client roster and revenue substantially while managing large-scale national sampling programs.</div>
                         <div class="career-websites">
-                            <a href="https://lookmg.com" target="_blank">www.lookmg.com</a>
+                            <a href="https://lookmediausa.com" target="_blank">www.lookmg.com</a>
                         </div>
                         <div class="career-metrics">
                             <div class="career-metric"><strong>40</strong><span>Clients</span></div>
