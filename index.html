@@ -117,31 +117,33 @@
         /* SECTION HEADERS */
         .section-header { text-align: center; margin-bottom: 3rem; }
         .section-label { font-size: 0.875rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--red); margin-bottom: 0.75rem; }
+        .section-label-gold { display: inline-flex; align-items: center; gap: 1rem; font-size: 0.8125rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #c9a962; margin-bottom: 0.75rem; }
+        .section-label-line { width: 50px; height: 2px; background: #c9a962; }
         .section-title { font-family: var(--font-display); font-size: 2.5rem; font-weight: 600; color: var(--grey-900); }
         .section-subtitle { font-size: 1.125rem; color: var(--grey-600); max-width: 700px; margin: 1rem auto 0; line-height: 1.7; }
 
         /* LOOKING FOR - ILLUSTRATED CARDS */
-        #looking-for { background: var(--teal-light); }
+        #looking-for { background: #EDF2F7; }
         .looking-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
-        .looking-card { background: white; border-radius: 24px; padding: 2rem; text-align: left; box-shadow: 0 8px 40px rgba(0,0,0,0.08); transition: all 0.4s ease; display: flex; flex-direction: column; }
-        .looking-card:hover { transform: translateY(-8px); box-shadow: 0 20px 60px rgba(0,131,143,0.2); }
+        .looking-card { background: white; border-radius: 20px; padding: 2rem; text-align: left; box-shadow: 0 4px 20px rgba(0,0,0,0.06); transition: all 0.3s ease; display: flex; flex-direction: column; }
+        .looking-card:hover { transform: translateY(-6px); box-shadow: 0 15px 40px rgba(21,34,56,0.12); }
         .looking-card-header { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1rem; }
-        .looking-icon { width: 60px; height: 60px; min-width: 60px; background: linear-gradient(135deg, var(--teal-light), #B2EBF2); border-radius: 16px; display: flex; align-items: center; justify-content: center; }
-        .looking-icon svg { width: 28px; height: 28px; fill: var(--teal); }
+        .looking-icon { width: 56px; height: 56px; min-width: 56px; background: #1a2744; border-radius: 14px; display: flex; align-items: center; justify-content: center; }
+        .looking-icon svg { width: 26px; height: 26px; fill: white; }
         .looking-card h3 { font-family: var(--font-display); font-size: 1.375rem; font-weight: 600; color: var(--grey-900); line-height: 1.3; margin: 0; }
         .looking-card p { font-size: 1rem; color: var(--grey-600); line-height: 1.7; margin: 0; }
-        .looking-card-tag { display: block; color: var(--grey-500); padding-top: 1rem; margin-top: auto; font-size: 0.8125rem; font-weight: 500; font-style: italic; letter-spacing: 0; text-transform: none; border-top: 1px solid var(--grey-200); }
+        .looking-card-tag { display: inline-block; background: #1a2744; color: white; padding: 0.625rem 1.25rem; margin-top: auto; font-size: 0.75rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; border-radius: 6px; align-self: flex-start; }
 
         /* WHY WORK WITH ME - VALUE-BASED ICONS */
         #why-me { background: linear-gradient(180deg, var(--white) 0%, var(--grey-50) 100%); }
-        #why-me .section-title { font-size: 2.75rem; color: var(--red); }
+        #why-me .section-title { font-size: 2.75rem; color: #1a2744; }
         #why-me .section-header { margin-bottom: 3.5rem; }
-        .why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
-        .why-card { background: var(--grey-50); border-radius: 20px; padding: 2rem; display: flex; gap: 1.5rem; align-items: flex-start; transition: all 0.3s ease; border: 2px solid transparent; }
-        .why-card:hover { background: white; border-color: var(--teal-light); box-shadow: 0 15px 50px rgba(0,131,143,0.12); transform: translateY(-4px); }
-        .why-icon { width: 56px; height: 56px; min-width: 56px; background: linear-gradient(135deg, var(--teal-light), #B2EBF2); border-radius: 16px; display: flex; align-items: center; justify-content: center; }
-        .why-icon svg { width: 28px; height: 28px; fill: var(--teal); }
-        .why-content h3 { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--grey-900); }
+        .why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+        .why-card { background: #F7FAFC; border-radius: 16px; padding: 2rem; display: flex; gap: 1.25rem; align-items: flex-start; transition: all 0.3s ease; }
+        .why-card:hover { background: white; box-shadow: 0 15px 40px rgba(21,34,56,0.1); transform: translateY(-4px); }
+        .why-icon { width: 54px; height: 54px; min-width: 54px; background: #1a2744; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+        .why-icon svg { width: 24px; height: 24px; fill: white; }
+        .why-content h3 { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem; color: #1a2744; }
         .why-content p { font-size: 0.9375rem; color: var(--grey-600); line-height: 1.7; margin: 0; }
 
         /* SKILLS CLOUD - ACTIVE VS PAST */
@@ -574,7 +576,7 @@
     <section id="looking-for">
         <div class="container">
             <div class="section-header">
-                <div class="section-label">Opportunities</div>
+                <div class="section-label-gold"><span class="section-label-line"></span>Opportunities<span class="section-label-line"></span></div>
                 <h2 class="section-title">How I Can Help</h2>
                 <p class="section-subtitle">I partner with brands and agencies<br>to create meaningful consumer connections.</p>
             </div>
@@ -611,7 +613,7 @@
     <section id="why-me">
         <div class="container">
             <div class="section-header">
-                <div class="section-label">Value Proposition</div>
+                <div class="section-label-gold"><span class="section-label-line"></span>Value Proposition<span class="section-label-line"></span></div>
                 <h2 class="section-title">Why Work With Me</h2>
             </div>
             <div class="why-grid">
