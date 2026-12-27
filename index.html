@@ -1371,12 +1371,14 @@
                 </div>
                 <div class="contact-card">
                     <h3>Let's Talk Solutions</h3>
-                    <form class="contact-form" action="https://formspree.io/f/placeholder" method="POST">
+                    <form class="contact-form" action="https://formsubmit.co/mike@stressfreegroup.com" method="POST">
+                        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
                         <input type="text" name="name" placeholder="Your Name" required>
                         <input type="email" name="email" placeholder="Your Email" required>
                         <input type="text" name="company" placeholder="Company / Brand">
                         <textarea name="message" placeholder="What challenges is your company currently facing? What's stopping you from reaching your goals?" required></textarea>
                         <button type="submit" class="btn btn-primary">Let's Solve This Together</button>
+                        <p class="form-note" role="status" style="margin:0"></p>
                     </form>
                 </div>
             </div>
@@ -1387,6 +1389,22 @@
         <p>&copy; 2026 Mike Katz. All rights reserved. | San Diego, CA</p>
     </footer>
 
+    <script>
+        document.querySelector('.contact-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const f = e.target, btn = f.querySelector('button'), note = f.querySelector('.form-note');
+            const data = Object.fromEntries(new FormData(f));
+            Object.assign(data, { _subject: 'MikeVertx.co inquiry from ' + data.name, _template: 'table', _captcha: 'false' });
+            btn.disabled = true; note.textContent = 'Sending...';
+            try {
+                const r = await fetch('https://formsubmit.co/ajax/mike@stressfreegroup.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+                const j = await r.json();
+                if (!r.ok || String(j.success) === 'false') throw new Error('not sent');
+                f.reset(); note.textContent = 'Thank you. Your message was sent and I will reply personally.';
+            } catch (x) { note.textContent = 'That did not go through. Please call or text 619.663.7262, or email mike@stressfreegroup.com.'; }
+            btn.disabled = false;
+        });
+    </script>
     <script>
         function toggleTestimonials() {
             const hiddenCards = document.querySelectorAll('.testimonial-card.hidden');
