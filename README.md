@@ -1,4 +1,3 @@
 # MikeVertx.co
 
-Portfolio and digital CV for Mike Katz (Mike Vertx). Static site, deployed by Vercel from main.
-The previous site is kept under the tag v2-original.
+Static multi-page portfolio, deployed by Vercel from main. The original site is kept on the branch v2-original.
