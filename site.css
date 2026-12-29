@@ -336,3 +336,5 @@ footer{padding:44px 0!important}.f7{display:grid!important;grid-template-columns
 @media(max-width:800px){.ag9 .in{grid-template-columns:1fr;gap:24px}.ag9 dl div{grid-template-columns:86px 1fr}}
 
 .hero .say1 h1{font-size:clamp(29px,4vw,58px)!important}@media(max-width:700px){.hero .say1 h1{font-size:min(8vw,44px)!important}}.hero h1 span{white-space:nowrap}.ag9 .lead+p{margin-top:14px}
+
+.rs8 .in{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}.rs8{padding-top:20px}.rb8{display:grid;grid-template-columns:1fr 1fr;gap:14px}.rb8 .btn{text-align:center;justify-content:center;white-space:nowrap}@media(max-width:700px){.rb8{grid-template-columns:1fr;width:100%}}
