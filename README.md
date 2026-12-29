@@ -12,3 +12,4 @@ Every brand has its own page at `/work/<brand>/index.html`, and all brands are l
   `WEBSITES_Claude/03_CLIENT WEBSITES/MikeVertx/v7/`. Hand edits must be copied there or the next build will drop them.
 - The last single-page version is on the branch `v6-single-page`.
 - Mike's own words win over old records: Remy Martin V was off-premise only (white dresses); Remy Martin VSOP was on and off-premise (red dresses) and had the Ringleader program. They are two separate brands.
+- December 28, 2026 redesign: company and website cards, the three-discipline banner, testimonials and the origin story live in `lux.py`; timeline logos and links live in `tl.py`.
