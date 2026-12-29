@@ -18,7 +18,7 @@ module.exports = async (req, res) => {
   if (!name || !/^[^\s@<>,;"]+@[^\s@<>,;"]+\.[^\s@<>,;"]+$/.test(email)) return res.status(400).json({ ok: false, error: 'fields' });
   const key = process.env.RESEND_API_KEY;
   if (!key) return res.status(503).json({ ok: false, error: 'setup' });
-  const rows = [['Name', name], ['Email', email], ['Company', line(d.company, 160)], ['Topic', topic], ['Start', line(d.start, 80)],
+  const rows = [['Name', name], ['Email', email], ['Phone', line(d.phone, 40)], ['Company', line(d.company, 160)], ['Topic', topic], ['Start', line(d.start, 80)],
     [line(d.q1, 100) || 'Question 1', line(d.a1, 1000)], [line(d.q2, 100) || 'Question 2', line(d.a2, 1000)],
     ['Message', clean(d.message, 5000)], ['Came from', line(d.from, 300)]].filter(r => r[1]);
   try {
